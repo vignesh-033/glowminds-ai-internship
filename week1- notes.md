@@ -29,5 +29,24 @@ it is an nueral network architecture
  high - creative response(1000 tokens)
  medium - medium respone200 tokens)
  low - low response ( 50 tokens)
-
+ 1. PROMPT
+A prompt is the text or instruction given to an AI model to generate a response.
+Eg:- ChatGPT, Gemini, Claude.
+2. PROMPT ENGINEERING
+Writing and improving prompts to get accurate, relevant and consistent AI responses.
+Eg:- GitHub Copilot, Grammarly.
+3. CONTEXT ENGINEERING
+Providing the right information, documents, previous messages and examples to AI for better responses.
+Eg:- NotebookLM, Microsoft Copilot.
+COMPONENTS OF PROMPT
+1. ROLE
+Defines how the AI should behave or what role it should act as.
+Asking AI to perform a task without providing examples.
+Eg:- Google Translate, Perplexity AI.
+2. ONE-SHOT
+Providing one example before asking AI to perform a similar task.
+Eg:- Jasper AI, Canva AI.
+3. FEW-SHOT
+Providing 2–5 examples to help AI understand the expected output.
+Eg:- OpenAI API, Google Vertex AI.
  
